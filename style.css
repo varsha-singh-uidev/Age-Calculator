@@ -1,0 +1,104 @@
+:root{
+    --body-col: #F7F7F7;
+     --container-col: #ddddf8;
+    /* --container-col: #FFFFFF; */
+    --border-col: #CCCCCC;
+    --button-col: #007BFF;
+    --button-hover: #0056B3;
+    --white: #fff;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: var(--body-col);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+.main_container{
+    width: 640px;
+    height: 280px;
+    border-radius: 5px;
+    background-color: var(--container-col);
+    box-shadow: rgba(100, 100, 111, 0.2) 2px 7px 25px 1px;
+    margin-top: 100px;
+    padding: 20px;
+    gap: 18px;
+}
+.sec_container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.head{
+    font-size: 36px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.prompt{
+    font-weight: bold;
+}
+.input{
+    width: 300px;
+    height: 30px;
+    border: 1px solid var(--border-col);
+    border-radius: 5px;
+    padding-block: 10px;
+    padding-inline: 10px;
+}
+.button, .button2{
+    border: none;
+    border-radius: 5px;
+    background-color: var(--button-col);
+    color: var(--white);
+    width: 120px;
+    height: 35px;
+    transition: background-color 0.3s ease-in;
+    cursor: pointer;
+}
+.button:hover, .button2:hover{
+    background-color: var(--button-hover);
+}
+.display{
+    margin-top: 20px;
+    margin-bottom: 24px;
+    font-weight: 600;
+    font-size: 24px;
+}
+/* media query */
+@media (max-width: 480px) {
+  .head {
+    font-size: 24px;
+  }
+
+  .prompt {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .input {
+    max-width: 240px;
+    font-size: 14px;
+  }
+
+  .button_container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .button, .button2 {
+    width: 100%;
+  }
+
+  .display {
+    font-size: 18px;
+  }
+}
